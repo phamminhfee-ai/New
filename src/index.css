@@ -1,0 +1,74 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --font-display: 'Chakra Petch', system-ui, sans-serif;
+    --font-sans: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+    --font-mono: 'JetBrains Mono', ui-monospace, monospace;
+    --surface-void: #0a0f1c;
+    --surface-panel: rgba(15, 22, 38, 0.94);
+    --surface-card: rgba(23, 33, 56, 0.94);
+    --border-subtle: rgba(148, 163, 184, 0.2);
+    --accent-amber: #ffc857;
+    --accent-cyan: #38bdf8;
+    --accent-power: #39ff55;
+    --accent-danger: #ff536b;
+  }
+
+  * {
+    box-sizing: border-box;
+  }
+
+  html,
+  body,
+  #root {
+    margin: 0;
+    padding: 0;
+    width: 100%;
+    height: 100%;
+    overflow: hidden;
+    background-color: var(--surface-void);
+    color: #eef4ff;
+    font-family: var(--font-sans);
+    -webkit-user-select: none;
+    user-select: none;
+    -webkit-font-smoothing: antialiased;
+  }
+}
+
+.font-display {
+  font-family: var(--font-display);
+}
+
+.font-mono-num {
+  font-family: var(--font-mono);
+  font-variant-numeric: tabular-nums;
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+.hud-stroke {
+  paint-order: stroke fill;
+  text-shadow: 0 2px 6px rgba(4, 7, 15, 0.9), 0 0 1px rgba(4, 7, 15, 0.95);
+}
+
+/* Custom sleek scrollbar for map viewport and tool strip */
+.game-scroll::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+.game-scroll::-webkit-scrollbar-track {
+  background: rgba(10, 15, 28, 0.4);
+}
+
+.game-scroll::-webkit-scrollbar-thumb {
+  background: rgba(148, 163, 184, 0.28);
+  border-radius: 3px;
+}
+
+.game-scroll::-webkit-scrollbar-thumb:hover {
+  background: rgba(255, 200, 87, 0.55);
+}

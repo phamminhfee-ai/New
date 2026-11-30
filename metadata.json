@@ -1,0 +1,6 @@
+{
+  "name": "FEETEAM",
+  "description": "Game chiến thuật isometric xây dựng căn cứ, tháp phòng thủ 3D và chỉ huy đội quân với hai chế độ Survival và Attack.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
